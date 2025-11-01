@@ -1,0 +1,12 @@
+You're running for 30 minute(s)
+Intensity: 6
+
+You're riding for 20 minute(s)
+Intensity: 48
+
+You're running for 40 minute(s)
+Intensity: 8
+
+You're riding for 20 minute(s)
+Intensity: 64
+

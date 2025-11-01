@@ -1,0 +1,4 @@
+run 30 2
+bike 20 3
+run 40 2
+bike 20 4
